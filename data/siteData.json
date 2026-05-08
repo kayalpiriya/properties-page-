@@ -1,0 +1,223 @@
+{
+  "navbar": {
+    "logos": {
+      "emblem": "/logo.png",
+      "brandName": "/faava.png"
+    },
+    "navLinks": [
+      { "name": "About Us", "path": "/about-us" },
+      { "name": "Products", "path": "/products" },
+      { "name": "Services", "path": "/services" },
+      { "name": "Popular Area", "path": "/popular-area" },
+      { "name": "Contact", "path": "/contact" }
+    ],
+    "icons": {
+      "search": "/search-normal (1).svg",
+      "menu": "/menu (1).svg"
+    }
+  },
+   "hero": {
+    "title": {
+      "line1": "Masters of",
+      "line2": "Consistency and",
+      "highlight": "Quality.",
+      "emoji": "🤩"
+    },
+    "stats": [
+      { "value": "500k+", "label": "Users use this app" },
+      { "value": "20k+", "label": "Users review this app" }
+    ],
+    "houseImage": "/pngegg (2).png",
+    "search": {
+      "buyRent": { "label": "Buy", "value": "Rent" },
+      "propertyType": { "label": "Property Type", "value": "Apartment" },
+      "price": { "label": "Price", "value": "$2000 - $4000" },
+      "btnText": "Search"
+    }
+  },
+
+   "aboutSection": {
+    "header": {
+      "title": "Latest offplan projects in",
+      "highlight": "Dubai",
+      "description": "Whether you're selling, renting, buying, or seeking property valuation services, we are here to assist you every step of the way. Contact us today for exceptional real estate solutions."
+    },
+    "cards": [
+      {
+        "id": 1,
+        "icon": "/feather_activity.svg",
+        "title": "OUR PHILOSHOPY",
+        "description": "At the core of our business philosophy lie our strengths and competitive advantages that set us apart in the real estate industry. With years of experience in the vibrant Dubai and UAE real estate market.",
+        "isHighlighted": false
+      },
+      {
+        "id": 2,
+        "icon": "/feather_command.svg",
+        "title": "OUR VISION & MISSION",
+        "description": "Our vision is to offer exclusive after-sales client services which helps our company to create well-established client network in our key markets.",
+        "isHighlighted": true
+      },
+      {
+        "id": 3,
+        "icon": "/feather_navigation.svg",
+        "title": "OUR EXPERTISE",
+        "description": "What truly differentiates us from the competition is our commitment to providing premium and comprehensive after-sales client services.",
+        "isHighlighted": false
+      },
+      {
+        "id": 4,
+        "icon": "/feather_trending-up.svg",
+        "title": "PROPERTY CONSULTANT",
+        "description": "Buyown House Properties is currently seeking talented individuals to join our thriving team as Property Consultants.",
+        "isHighlighted": false
+      }
+    ],
+    "stats": [
+      { "label": "PRODUCT", "value": "10,0000+" },
+      { "label": "LIKES", "value": "45600" },
+      { "label": "SALE", "value": "576864" },
+      { "label": "CUSTOMERS", "value": "947444" }
+    ]
+  },
+   "offplanProjects": {
+    "header": {
+      "title": "Latest offplan projects in",
+      "highlight": "Dubai"
+    },
+    "projects": [
+      { "id": 1, "image": "/Rectangle 27.png", "title": "2-Bedroom | Vacant | City View | Chiller on DEWA", "price": "$4,200,000" },
+      { "id": 2, "image": "/Rectangle 27 (1).png", "title": "2-Bedroom | Vacant | City View | Chiller on DEWA", "price": "$4,200,000" },
+      { "id": 3, "image": "/Rectangle 27 (2).png", "title": "2-Bedroom | Vacant | City View | Chiller on DEWA", "price": "$4,200,000" },
+      { "id": 4, "image": "/Rectangle 27 (3).png", "title": "2-Bedroom | Vacant | City View | Chiller on DEWA", "price": "$4,200,000" },
+      { "id": 5, "image": "/Rectangle 27 (4).png", "title": "2-Bedroom | Vacant | City View | Chiller on DEWA", "price": "$4,200,000" },
+      { "id": 6, "image": "/Rectangle 27 (5).png", "title": "2-Bedroom | Vacant | City View | Chiller on DEWA", "price": "$4,200,000" }
+    ],
+    "labels": {
+      "location": "Atlantis The Royal Residences, Dubai",
+      "description": "BuyOwn House Properties is delighted to present this large 7-bedroom villa plus",
+      "bookNow": "Book Now",
+      "allAds": "All ads"
+    }
+  },
+   "happyClients": {
+    "header": {
+      "title": "What our happy",
+      "highlight": "client say",
+      "description": "Several selected clients, who already believe in our service."
+    },
+    "testimonial": {
+      "name": "Matthew Paul",
+      "text": "Perfect, very good job! Thank you for the amazing design and work. Really impressed with the high quality and quick turnaround time. Highly recommend.",
+      "image": "/Frame 6839 1.png"
+    },
+    "avatars": [
+      { "src": "/unsplash_O3ymvT7Wf9U.svg", "style": "top-[120px] left-[110px] w-[110px] h-[110px] border-4 z-20" },
+      { "src": "/unsplash_3TLl_97HNJo.svg", "style": "top-[30px] left-[130px] w-[60px] h-[60px] z-10" },
+      { "src": "/unsplash_mEZ3PoFGs_k.svg", "style": "top-[75px] left-[10px] w-[85px] h-[85px] z-10" },
+      { "src": "/unsplash_et_78QkMMQs.svg", "style": "top-[85px] right-[80px] w-[50px] h-[50px] z-10" },
+      { "src": "/unsplash_6anudmpILw4.svg", "style": "top-[160px] right-[45px] w-[45px] h-[45px] z-10" },
+      { "src": "/unsplash_W7b3eDUb_2I.svg", "style": "bottom-[80px] right-[90px] w-[55px] h-[55px] z-10" },
+      { "src": "/unsplash_OhKElOkQ3RE.svg", "style": "bottom-[15px] left-[100px] w-[85px] h-[85px] z-10" },
+      { "src": "/unsplash_d1UPkiFd04A.svg", "style": "bottom-[90px] left-[15px] w-[55px] h-[55px] z-10" }
+    ]
+  },
+   "clientsMentions": {
+    "heading": "TRUSTED BY OVER 1K+ COMPANIES",
+    "logos": [
+      { "id": 1, "src": "/Group (1).svg", "w": 137.148, "h": 21.361, "alt": "OpenZeppelin" },
+      { "id": 2, "src": "/Group (2).svg", "w": 137.148, "h": 17.829, "alt": "Oracle" },
+      { "id": 3, "src": "/Group (3).svg", "w": 137.149, "h": 28.326, "alt": "Morpheus" },
+      { "id": 4, "src": "/Group (4).svg", "w": 137.148, "h": 21.006, "alt": "Samsung" },
+      { "id": 5, "src": "/Group (5).svg", "w": 137.146, "h": 24.962, "alt": "Monday.com" },
+      { "id": 6, "src": "/Group (6).svg", "w": 137.148, "h": 28.075, "alt": "Segment" },
+      { "id": 7, "src": "/Group (7).svg", "w": 137.148, "h": 32.139, "alt": "Protonet" }
+    ]
+  
+  },
+  "happyClientBanner": {
+    "mainHeader": {
+      "title": "What our happy",
+      "highlight": "client say",
+      "description": "Several selected clients, who already believe in our service."
+    },
+    "ctaBox": {
+      "title": "We will solve these problems for you. 😍",
+      "subtext": "Join with more 1200+ happy customers",
+      "avatars": [
+        "/Item.svg",
+        "/Item (1).svg",
+        "/Item (3).svg",
+        "/Item (2).svg",
+        "/Item (4).svg"
+      ],
+      "otherText": "and others",
+      "buttonText": "Registration"
+    }
+  },
+  "faqSection": {
+    "header": {
+      "title": "Frequently asked",
+      "highlight": "“questions”",
+      "subHeader": "You asked, we answered! ✋",
+      "description": "Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo lorem Ipsum is simply dummy text of the printing and typesetting."
+    },
+    "items": [
+      {
+        "question": "What features come with Designer Search?",
+        "answer": "With the Job Board you have access to one job posting and you can easily swap out listings as many times as you need to. If you’d like to have multiple postings up at the same time, you are able to purchase multiple Job Board subscriptions."
+      },
+      {
+        "question": "What features come with the Job Board?",
+        "answer": "Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium."
+      },
+      {
+        "question": "How many jobs can I post with the Job Board?",
+        "answer": "Totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae."
+      },
+      {
+        "question": "What comes with the Job Board and Designer Search bundle?",
+        "answer": "Vitae dicta sunt explicabo lorem Ipsum is simply dummy text of the printing and typesetting."
+      },
+      {
+        "question": "Is this a monthly subscription?",
+        "answer": "Yes, it is a monthly subscription that you can cancel anytime."
+      },
+      {
+        "question": "How do I make a purchase?",
+        "answer": "You can make a purchase through our secure payment gateway using credit cards or digital wallets."
+      }
+    ]
+
+  },
+   "footer": {
+    "logos": {
+      "emblem": "/logo.png",
+      "brandName": "/faava.png"
+    },
+    "reachUs": [
+      { "icon": "/call-calling.svg", "value": "+1012 3456 789", "alt": "Call" },
+      { "icon": "/sms.svg", "value": "demo@gmail.com", "alt": "Email" },
+      { "icon": "/location (1).svg", "value": "132 Dartmouth Street Boston, Massachusetts 02156 United States", "alt": "Location", "isAddress": true }
+    ],
+    "companyLinks": [
+      { "label": "About", "path": "#" },
+      { "label": "Contact", "path": "#" },
+      { "label": "Blogs", "path": "#" }
+    ],
+    "legalLinks": [
+      { "label": "Privacy Policy", "path": "#" },
+      { "label": "Terms & Services", "path": "#" },
+      { "label": "Terms of Use", "path": "#" },
+      { "label": "Refund Policy", "path": "#" }
+    ],
+    "quickLinks": [
+      { "label": "Techlabz Keybox", "path": "#" },
+      { "label": "Downloads", "path": "#" },
+      { "label": "Forum", "path": "#" }
+    ],
+    "map": {
+      "bg": "/Rectangle.png",
+      "marker": "/Spotlight Marker.svg"
+    }
+  }
+}
